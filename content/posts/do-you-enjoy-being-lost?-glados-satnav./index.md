@@ -13,12 +13,9 @@ very quick and dirty instructions
 
 1. install the required apps
 
-SherpaTTS from F-Droid
+SherpaTTS from F-Droid https://f-droid.org/packages/org.woheller69.ttsengine/ 
 
-https://f-droid.org/packages/org.woheller69.ttsengine/ 
-
-and install OsmAnd
-https://f-droid.org/packages/net.osmand.plus/
+and install OsmAnd  https://f-droid.org/packages/net.osmand.plus/
 
 
 2. set Glados in SherpaTTS
