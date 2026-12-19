@@ -3,31 +3,37 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>https://yorkshiregeek.co.uk/posts/do-you-enjoy-being-lost-glados-satnav./</loc>
+    <lastmod>2026-12-19T18:57:51+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://yorkshiregeek.co.uk/posts/</loc>
+    <lastmod>2026-12-19T18:57:51+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://yorkshiregeek.co.uk/</loc>
+    <lastmod>2026-12-19T18:57:51+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://yorkshiregeek.co.uk/posts/sounds-a-bit-gay-tbh/</loc>
     <lastmod>2026-04-03T15:35:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/sounds-a-bit-gay-tbh/</loc>
-    <lastmod>2026-04-03T15:35:00+01:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-04-03T15:35:00+01:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/posts/current-projects-april-2026/</loc>
+    <loc>https://yorkshiregeek.co.uk/posts/current-projects-april-2026/</loc>
     <lastmod>2026-04-03T14:13:13+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/helloworld/</loc>
+    <loc>https://yorkshiregeek.co.uk/posts/helloworld/</loc>
     <lastmod>2026-03-22T15:54:28+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
