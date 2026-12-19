@@ -7,7 +7,7 @@ title = 'Do You Enjoy Being Lost? Glados Satnav.'
 
 After seeing a video of a Glados sat nav, I want...no I Needed that in my life!!
 
-
+a poorly made demo [on youtube](https://youtube.com/shorts/9cyn8Ngx7mQ) 
 very quick and dirty instructions 
 
 
