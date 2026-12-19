@@ -8,6 +8,8 @@ title = 'Do You Enjoy Being Lost? Glados Satnav.'
 After seeing a video of a Glados sat nav, I want...no I Needed that in my life!!
 
 
+very quick and dirty instructions 
+
 
 1. install the required apps
 
@@ -50,4 +52,11 @@ in the driving menu change the voice prompt language to en-glados-tts
 
 
 
-if the en-glados_tts isnt' showing up, kill the app and restart it.
+if the en-glados_tts isnt' showing up, kill the app and restart it
+
+
+sources:
+
+[OsmAnd Docs1](https://osmand.net/docs/technical/contributions/voice-prompts/1u)
+
+[OsmAnd Docs2](https://osmand.net/docs/technical/osmand-file-formats/osmand-voice-package/#)
